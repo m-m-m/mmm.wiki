@@ -1,4 +1,10 @@
+== Use
 * link:Home[]
 * link:Credits[]
+
+== Develop
+* link:Release[]
+
+== Meta
 * link:ExternalBugs[]
 * link:SoftwarePatents[]
