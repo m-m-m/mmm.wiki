@@ -8,7 +8,6 @@ toc::[]
 == Maven and ecosystem
 
 * http://jira.codehaus.org/browse/MNG-1683[MNG-1683] - type zip for packaging ?
-* http://jira.codehaus.org/browse/MFINDBUGS-81[MFINDBUGS-81] - Unable to provide references to "resources"
 * http://jira.codehaus.org/browse/MNG-4161[MNG-4161] - possibility to omit version in dependency of same project
 * http://jira.codehaus.org/browse/MNG-2971[MNG-2971] - Variables are not replaced into installed pom file
 * http://jira.codehaus.org/browse/MCHANGELOG-67[MCHANGELOG-67] - Add parameter to allow errors during build (for offline mode)
