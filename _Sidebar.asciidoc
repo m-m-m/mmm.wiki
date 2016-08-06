@@ -6,6 +6,7 @@
 * link:Credits[]
 
 == Develop
+* link:Contributing[]
 * link:DeveloperGuide[]
 * link:Release[]
 
