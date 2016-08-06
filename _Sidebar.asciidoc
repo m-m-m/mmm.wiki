@@ -1,3 +1,4 @@
 * link:Home[]
+* link:Credits[]
 * link:ExternalBugs[]
 * link:SoftwarePatents[]
