@@ -10,7 +10,7 @@ The project is using http://maven.apache.org[maven] as build- and management-too
 
 * http://maven.apache.org/guides/getting-started/index.html[Getting started]
 * http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html[Project layout]
-* link:Deploy
+* link:Deploy[]
 
 == GIT
 For version control we are using https://git-scm.com/[GIT]. Download and install https://git-scm.com/download/[git]. If you are using windows you might also want to install https://tortoisegit.org/[tortoisegit]. 
