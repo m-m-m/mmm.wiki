@@ -69,7 +69,7 @@ toc::[]
 * Chrome: https://code.google.com/p/chromium/issues/detail?id=17325[17325] - unsafe javascript attempt to access frame not caught with try catch
 * Firefox: https://bugzilla.mozilla.org/show_bug.cgi?id=888320[888320] - implement all time and date related input types
 
-##Sonar
-* [SONAR-4536](http://jira.codehaus.org/browse/SONAR-4536) - Use every available "sonar.*" property when running an analysis with Maven
-* [SONAR-2055](http://jira.codehaus.org/browse/SONAR-2055) - Copied rule can't be restored from profile backup
-* [SONAR-1980](http://jira.codehaus.org/browse/SONAR-1980) - When Findbugs is launched but the target/classes directory is empty, the analysis should not fail
+== Sonar
+* https://jira.sonarsource.com/browse/SONAR-4536[SONAR-4536] - Use every available "sonar.*" property when running an analysis with Maven
+* https://jira.sonarsource.com/browse/SONAR-2055[SONAR-2055] - Copied rule can't be restored from profile backup
+* https://jira.sonarsource.com/browse/SONAR-1980[SONAR-1980] - When Findbugs is launched but the target/classes directory is empty, the analysis should not fail
