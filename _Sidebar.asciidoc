@@ -3,6 +3,7 @@
 * link:Credits[]
 
 == Develop
+* link:DeveloperGuide[]
 * link:Release[]
 
 == Meta
