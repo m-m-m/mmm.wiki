@@ -11,12 +11,11 @@ toc::[]
 * https://issues.apache.org/jira/browse/MNG-4161[MNG-4161] - possibility to omit version in dependency of same project
 * https://issues.apache.org/jira/browse/MNG-1683[MNG-1683] - type zip for packaging ?
 * https://issues.apache.org/jira/browse/MNG-2971[MNG-2971] - Variables are not replaced into installed pom file
-* https://issues.apache.org/jira/browse/MCHANGELOG-67[MCHANGELOG-67] - Add parameter to allow errors during build (for offline mode)
 * https://issues.apache.org/jira/browse/MNG-2172[MNG-2172] - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
-* https://issues.apache.org/jira/browse/PLXUTILS-37[PLXUTILS-37] - Ability to pick items from a list in a property declaration.
 * https://issues.apache.org/jira/browse/MNG-2496[MNG-2496] - dependencyManagement not used for dependencies in plugin section.
 * https://issues.apache.org/jira/browse/SCM-585[SCM-585] - "repository cannot be null" on ScmManager.makeProviderScmRepository(String, File)
 * https://issues.apache.org/jira/browse/SUREFIRE-478[SUREFIRE-478] - Specifying aggregate plus an outputDirectory results in an empty surefire-report.html file 
+* https://issues.apache.org/jira/browse/MCHANGELOG-67[MCHANGELOG-67] - Add parameter to allow errors during build (for offline mode)
 * https://issues.apache.org/jira/browse/JAVANCSS-53[JAVANCSS-53] - Can't parse Java 1.7 code 
 
 == M2E
