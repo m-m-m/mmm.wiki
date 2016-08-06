@@ -9,4 +9,4 @@ This `mmm` repository is used for general and strategic aspects concerning the w
 == Links
 
 * http://m-m-m.github.io/maven/apidocs/[JavaDoc]
-* https://github.com/m-m-m/mmm#mmm[Modules]
+* https://github.com/m-m-m/mmm#mmm[Modules] (Overview)
