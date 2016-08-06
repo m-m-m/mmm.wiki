@@ -1,5 +1,6 @@
 == Use
 * link:Home[]
+* link:Download[]
 * http://m-m-m.github.io/maven/apidocs/[JavaDoc]
 * https://github.com/m-m-m/mmm#mmm[Modules]
 * link:Credits[]
