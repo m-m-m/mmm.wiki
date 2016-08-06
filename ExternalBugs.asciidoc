@@ -1,9 +1,9 @@
+:toc: macro
+toc::[]
+
 == External Bugs
 
 Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
-
-:toc: macro
-toc::[]
 
 == Maven and ecosystem
 
