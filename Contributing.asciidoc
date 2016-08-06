@@ -1,0 +1,35 @@
+= Contributing
+
+Great to see you here. We appreciate your contribution and thank you for any kind of feedback or help.
+However, please read the following guidelines to avoid that your work gets rejected or you waste time.
+
+== Create issues
+
+We are happy to receive your feedback, bug reports, and ideas for improvement. Please consider:
+
+* Do not misuse issues for asking questions. Questions should be asked via https://sourceforge.net/p/m-m-m/discussion/development/[forum], stackoverflow, etc.
+* File the issue in the according repository (https://github.com/m-m-m/util/issues/[util], https://github.com/m-m-m/l10n/issues/[l10n], https://github.com/m-m-m/jpa/issues/[jpa], https://github.com/m-m-m/orient/issues/[orient], etc.)
+* search if the same issue may already exist and comment on that instead of creating a duplicate
+* Include details to understand the issue (affected version, stacktrace, screenshot, etc.)
+* Describe the expected behaviour
+* Use proper https://guides.github.com/features/mastering-markdown/[syntax] to mark code snipplets, bullet lists, stacktraces, etc.
+
+== Contribute Code
+
+We are looking forward to your code contribution. Please consider:
+
+* Please follow the github https://help.github.com/articles/using-pull-requests/[pull-request] workflow and provide your change as pull-request (PR)
+* Before you get started read the link:DeveloperGuide[]
+* When you plan a bigger change ensure you get in touch via an issue first
+* When working on issues link your commit to the issue via the following syntax:
++
+[source]
+#<issueId>: <describe your change>
++
+In case you worked on an issue from a different repository use this commit message format:
+[source]
+m-m-m/<repository>#<issueId>: <describe your change>
++
+So as an example:
+[source]
+m-m-m/util#2: added support for named parameters in NLS message text
