@@ -1,0 +1,72 @@
+== External Bugs
+
+Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
+
+:toc: macro
+toc::[]
+
+== Maven and ecosystem
+
+* http://jira.codehaus.org/browse/MNG-1683[MNG-1683] - type zip for packaging ?
+* http://jira.codehaus.org/browse/MFINDBUGS-81[MFINDBUGS-81] - Unable to provide references to "resources"
+* http://jira.codehaus.org/browse/MNG-4161[MNG-4161] - possibility to omit version in dependency of same project
+* http://jira.codehaus.org/browse/MNG-2971[MNG-2971] - Variables are not replaced into installed pom file
+* http://jira.codehaus.org/browse/MCHANGELOG-67[MCHANGELOG-67] - Add parameter to allow errors during build (for offline mode)
+* http://jira.codehaus.org/browse/MNG-2172[MNG-2172] - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
+* http://jira.codehaus.org/browse/PLXUTILS-37[PLXUTILS-37] - Ability to pick items from a list in a property declaration.
+* http://jira.codehaus.org/browse/MNG-2496[MNG-2496] - dependencyManagement not used for dependencies in plugin section.
+* http://jira.codehaus.org/browse/SCM-585[SCM-585] - "repository cannot be null" on ScmManager.makeProviderScmRepository(String, File)
+* http://jira.codehaus.org/browse/SUREFIRE-478[SUREFIRE-478] - Specifying aggregate plus an outputDirectory results in an empty surefire-report.html file 
+* http://jira.codehaus.org/browse/JAVANCSS-53[JAVANCSS-53] - Can't parse Java 1.7 code 
+
+== M2E
+* https://bugs.eclipse.org/bugs/show_bug.cgi?id=382797[382797] - Getting "Could not transfer artifact" for artifacts already in local repo
+* https://bugs.eclipse.org/bugs/show_bug.cgi?id=373023[373023] - Build path specifies execution environment JavaSE-1.x
+
+== Checkstyle
+* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1671882&group_id=29721[1671882] - Throwable occured (generic Exceptions)
+* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=2791544&group_id=29721[2791544] - Custom javadoc tags ...
+* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1155921&group_id=29721[29721] - RequireThis requires adding "this." to static members
+
+== Eclipse
+* https://bugs.eclipse.org/bugs/show_bug.cgi?id=338759[338759] -  The 'Suspend all validators' checkbox under Window > Preferences > Validation does not suspend validators
+* https://bugs.eclipse.org/bugs/show_bug.cgi?id=128661[128661] - Completion on type in javadoc formal references should not add import
+* https://bugs.eclipse.org/bugs/show_bug.cgi?id=252120[252120] - raw type diagnostic not coherent with javac one
+
+== GWT
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=1054[1054] - Serialize final fields in GWT-RPC
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=7224[7224] - Upgrade Jetty dependency
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=5068[5068] - Please add support for Object#clone()
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=2732[2732] - TAB escapes modal dialog box and gets stuck at next element
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=3954[3954] - click handler does not work when sinkevents is used (call to super was made)
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=4549[4549] - request for HasInputHandlers (onInput event)
+* https://code.google.com/p/google-web-toolkit/issues/detail?id=3042[3042] - RichTextToolbar not in GWT
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=1971[1971] - Need table capability in RichTextArea
+* http://code.google.com/p/google-web-toolkit/issues/detail?id=8323[8323] -  setTabIndex(-1) not working when attached
+* https://code.google.com/p/google-web-toolkit/issues/detail?id=5252[5252] - java.lang.IncompatibleClassChangeError Found interface com.google.gwt.user.client.Element, but class was expected
+
+== Spring
+* https://jira.springsource.org/browse/SPR-1358[SPR-1358] - ${...} placeholders support for import only works on system properties
+
+== Hibernate
+* https://hibernate.atlassian.net/browse/HHH-8958[HHH-8958] - Hibernate reflection bugs with generics
+
+== Java
+* https://github.com/m-m-m/util/issues/166[mmm-util-166] - Oracle compiler bug(s)
+* http://jira.codehaus.org/browse/MJAVADOC-308[MJAVADOC-308] - OutOfMemoryError
+* http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812[4910812] - Enhance Hot Code Replacement
+* http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=1059797[1059797] - Duplicate Method in Class.getDeclaredMethods() if return type overridden
+
+== Validation
+* https://hibernate.atlassian.net/browse/BVAL-252[BVAL-252] - Improve support for the creation of constraint libraries
+* https://hibernate.atlassian.net/browse/BVAL-225[BVAL-225] - Propose ability to provide default resource bundles (for a constraint definition provider)
+
+== Web-Technology (Browsers)
+* Chrome: https://code.google.com/p/chromium/issues/detail?id=152375[152375] - Add drop down toggle on input tag with datalist, see also [here](http://stackoverflow.com/questions/16133661/programmatically-make-datalist-of-inputtype-url-appear-with-javascript).
+* Chrome: https://code.google.com/p/chromium/issues/detail?id=17325[17325] - unsafe javascript attempt to access frame not caught with try catch
+* Firefox: https://bugzilla.mozilla.org/show_bug.cgi?id=888320[888320] - implement all time and date related input types
+
+##Sonar
+* [SONAR-4536](http://jira.codehaus.org/browse/SONAR-4536) - Use every available "sonar.*" property when running an analysis with Maven
+* [SONAR-2055](http://jira.codehaus.org/browse/SONAR-2055) - Copied rule can't be restored from profile backup
+* [SONAR-1980](http://jira.codehaus.org/browse/SONAR-1980) - When Findbugs is launched but the target/classes directory is empty, the analysis should not fail
