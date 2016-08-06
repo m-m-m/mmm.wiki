@@ -1,0 +1,7 @@
+# Welcome to the Mature Modular Meta-Framework
+
+The Mature Modular Meta-Framework (mmm) provides modules and best practices for development of (complex) applications. It therefore combines great Java frameworks like http://spring.io[spring], http://hibernate.org[hibernate], http://www.querydsl.com[QueryDSL], http://www.gwtproject.org[GWT], etc. to a holistic solution.
+
+The `mmm` repository links the repository of all other modules as git submodules together with an overall `pom.xml`. This allows to do intermediate builds with SNAPSHOT dependencies of parts that are not currently released.
+
+This `mmm` repository is used for general and strategic aspects concerning the whole project. Please file bugs or other issues in the corresponding repositories as this place is only for meta aspects of the project.
