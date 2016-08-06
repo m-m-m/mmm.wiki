@@ -72,3 +72,6 @@ toc::[]
 
 == Sonar
 * https://jira.sonarsource.com/browse/SONAR-5366[SONAR-5366] - Make it possible to back up and restore customizations of rules
+
+== SLF4J
+* https://github.com/qos-ch/slf4j/pull/157[157] - Feature to allow suppressing unsuccessful init error message
