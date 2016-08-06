@@ -35,6 +35,7 @@ toc::[]
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=128661[128661] - Completion on type in javadoc formal references should not add import
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=252120[252120] - raw type diagnostic not coherent with javac one
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=499260[499260] - change code template defaults (non-Javadoc)
+* https://bugs.eclipse.org/bugs/show_bug.cgi?id=358114[358114] - Formatting XHTML file clears closing brace of Expression Language
 
 == GWT
 * http://code.google.com/p/google-web-toolkit/issues/detail?id=1054[1054] - Serialize final fields in GWT-RPC
@@ -52,7 +53,7 @@ toc::[]
 * https://jira.springsource.org/browse/SPR-1358[SPR-1358] - ${...} placeholders support for import only works on system properties
 
 == Hibernate
-* https://hibernate.atlassian.net/browse/HHH-8958[HHH-8958] - Hibernate reflection bugs with generics
+* https://hibernate.atlassian.net/browse/HHH-8958[HHH-8958] - Support generic domain models
 
 == Java
 * https://github.com/m-m-m/util/issues/166[mmm-util-166] - Oracle compiler bug(s)
