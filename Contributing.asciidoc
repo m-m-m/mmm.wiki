@@ -5,6 +5,7 @@ toc::[]
 
 Great to see you here. We appreciate your contribution and thank you for any kind of feedback or help.
 However, please read the following guidelines to avoid that your work gets rejected or you waste time.
+First of all this project is available under an open-source link:License[license] and you have to agree that your contribution will also be subject to that license.
 
 == Create issues
 
