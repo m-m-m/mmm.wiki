@@ -1,0 +1,5 @@
+= License
+
+We are are truly open community-based project committed to https://github.com/m-m-m/mmm/blob/master/LICENSE[ASL 2.0]. The license is included in every repository and project. It will never change and the code is guaranteed to be free and open. However, we might once create new modules that can not be licenses under ASL 2.0 due to incompatibilities with other used libraries. In such case we will add a warning to clarify this circumstance.
+
+Even we provide specific value for IT business applications there is no company driving the project that is dictating the roadmap or trying to make money out of the code.
