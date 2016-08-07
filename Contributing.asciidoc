@@ -1,3 +1,6 @@
+:toc: macro
+toc::[]
+
 = Contributing
 
 Great to see you here. We appreciate your contribution and thank you for any kind of feedback or help.
@@ -33,3 +36,10 @@ m-m-m/<repository>#<issueId>: <describe your change>
 So as an example:
 [source]
 m-m-m/util#2: added support for named parameters in NLS message text
+
+== Contributing to documentation
+
+You found a typo in the documentation or you know a magic hint that is not yet documented? Great. You can just edit our wikis but please consider:
+
+* Technical usage documentation belongs to the JavaDoc and shall be contributed as code (see above)
+* Please follow these https://github.com/oasp/oasp-docgen/wiki#guidelines[wiki syntax guidelines] when editing or creating wiki pages
