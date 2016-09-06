@@ -66,7 +66,7 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * https://hibernate.atlassian.net/browse/BVAL-225[BVAL-225] - Propose ability to provide default resource bundles (for a constraint definition provider)
 
 == Web-Technology (Browsers)
-* Chrome: https://code.google.com/p/chromium/issues/detail?id=152375[152375] - Add drop down toggle on input tag with datalist, see also [here](http://stackoverflow.com/questions/16133661/programmatically-make-datalist-of-inputtype-url-appear-with-javascript).
+* Chrome: https://code.google.com/p/chromium/issues/detail?id=152375[152375] - Add drop down toggle on input tag with datalist, see also http://stackoverflow.com/questions/16133661/programmatically-make-datalist-of-inputtype-url-appear-with-javascript[here].
 * Chrome: https://code.google.com/p/chromium/issues/detail?id=17325[17325] - unsafe javascript attempt to access frame not caught with try catch
 * Firefox: https://bugzilla.mozilla.org/show_bug.cgi?id=888320[888320] - implement all time and date related input types
 
