@@ -75,3 +75,8 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 
 == SLF4J
 * https://github.com/qos-ch/slf4j/pull/157[157] - Feature to allow suppressing unsuccessful init error message
+
+== Flyway
+* https://github.com/flyway/flyway/issues/1352[1352] - Detected applied migration not resolved locally
+* https://github.com/flyway/flyway/issues/1419[1419] - cleanOnValidationError and failed migration
+* https://github.com/flyway/flyway/issues/1192[1192] - allow wildcard in flyway.locations
