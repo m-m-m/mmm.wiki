@@ -1,3 +1,6 @@
 = Download
 
-This project provides many helpful libraries that are distributed via the central maven repository at groupId https://repo1.maven.org/maven2/net/sf/m-m-m/[net.sf.m-m-m].
+This project provides many helpful Java modules that are distributed via the central maven repository:
+
+* `groupId` https://repo1.maven.org/maven2/io.github/m-m-m/[io.github.m-m-m] contains the new modules for Java11+
+* `groupId` https://repo1.maven.org/maven2/net/sf/m-m-m/[net.sf.m-m-m] contains existing libraries with backward compatibility to Java8 (or even less).
