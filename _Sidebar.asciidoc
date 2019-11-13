@@ -2,7 +2,7 @@
 * link:Home[]
 * link:Download[]
 * link:License[]
-* http://m-m-m.github.io/maven/apidocs/[JavaDoc]
+* https://m-m-m.github.io/docs/api/[JavaDoc]
 * https://github.com/m-m-m/mmm#mmm[Modules]
 * link:Credits[]
 
