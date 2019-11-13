@@ -1,13 +1,11 @@
-= Welcome to the Mature Modular Meta-Framework
+= Marvelous-Micro-Modules
 
-The Mature Modular Meta-Framework (mmm) provides modules and best practices for development of (complex) applications. It therefore combines great Java frameworks like http://spring.io[spring], http://hibernate.org[hibernate], http://www.querydsl.com[QueryDSL], http://www.gwtproject.org[GWT], etc. to a holistic solution.
+Marvelous-Micro-Modules (mmm) provides Java modules for development of applications.
 
-The `mmm` repository links the repository of all other modules as git submodules together with an overall `pom.xml`. This allows to do intermediate builds with SNAPSHOT dependencies of parts that are not currently released.
-
-This `mmm` repository is used for general and strategic aspects concerning the whole project. Please file bugs or other issues in the corresponding repositories as this place is only for meta aspects of the project.
+This `mmm` repository is used for general and strategic aspects concerning the whole project. To find code or specific documentation, file issues, create pull-requests, etc. please go to the corresponding repositories as this place is only for meta aspects of the project.
 
 == Links
 
-* http://m-m-m.github.io/maven/apidocs/[JavaDoc]
-* https://github.com/m-m-m/mmm#mmm[Modules] (Overview)
+* https://m-m-m.github.io/[Homepage]
+* https://m-m-m.github.io/docs/api/[JavaDoc]
 * link:Download[]
