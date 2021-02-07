@@ -15,9 +15,6 @@ The project is using http://maven.apache.org[maven] as build- and management-too
 == GIT
 For version control we are using https://git-scm.com/[GIT]. Download and install https://git-scm.com/download/[git]. If you are using windows you might also want to install https://tortoisegit.org/[tortoisegit]. 
 
-If you are having trouble that your `gitconfig` gets lost and git thinks your homedrive is on drive `Z:` then go to windows environment variables and set `HOME` to `%USERPROFILE%`.
-On linux just install via package-manager.
-
 == Eclipse
 We are using https://github.com/devonfw/ide/#devonfw-ide[devonfw-ide].
 When asked for the settings URL after running `setup` please enter: https://github.com/m-m-m/settings.git
