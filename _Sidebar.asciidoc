@@ -9,7 +9,6 @@
 == Develop
 * link:Contributing[]
 * link:DeveloperGuide[]
-* link:Release[]
 
 == Meta
 * link:Reinvent-the-wheel[]
