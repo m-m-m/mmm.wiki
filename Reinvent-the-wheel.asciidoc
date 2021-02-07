@@ -50,7 +50,7 @@ Java missed out the real problems and never defined a standard that solves the p
 
 === JPA
 
-I do not want to offend anybody but IMHO the entire design of JPA is flawed.
+We do not want to offend anybody but IMHO the entire design of JPA is flawed.
 The "call-by-reference" approach with auto-comitting `managed` entities after dirty check on transaction commit might have been initially an idea to make life of developers most simple.
 However, exactly the opposite is the case:
 When building large and complex data-models and systems you will either end up with transfer-objects or with a messy and unmaintainable app.
