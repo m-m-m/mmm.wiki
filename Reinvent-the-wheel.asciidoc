@@ -45,7 +45,7 @@ One problem is that you have to write a lot of boilerplate code with getters, se
 You might say, to get rid of boilerplate code, you can use https://projectlombok.org/[Lombok] or alternative languages like https://kotlinlang.org/[Kotlin].
 Indeed this help to cure the problem but that is not it!!!
 You need to understand the full problem because there are tons of framework that need to instrospect and map Java Beans.
-Further you need to implement `AttributeConverter`s for JPA, `JsonSerializer`s and `JsonDeserializer`s for Jackson, `XmlAdapter`s for JAX-B, `ConstraintValidator`s and `Constraint`-Annotations for Bean-Validation, etc. that is also lots of boilerplate code.
+Further you need to implement ``AttributeConverter``s for JPA, ``JsonSerializer``s and ``JsonDeserializer``s for Jackson, ``XmlAdapter``s for JAX-B, ``ConstraintValidator``s and `Constraint`-Annotations for Bean-Validation, etc. that is also lots of boilerplate code.
 Java missed out the real problems and never defined a standard that solves the problems from the root.
 
 === JPA
