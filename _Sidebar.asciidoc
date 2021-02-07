@@ -1,9 +1,8 @@
 == Use
-* link:Home[]
+* https://m-m-m.github.io[Homepage]
 * link:FAQ[]s
 * link:Download[]
 * link:License[]
-* https://github.com/m-m-m/mmm#mmm[Modules]
 * link:Credits[]
 
 == Develop
