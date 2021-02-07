@@ -5,6 +5,22 @@ toc::[]
 
 Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
 
+== Java
+
+Most regular Java developers never hit bugs in JDK. However, when working on bleeding-edge or doing complex things like in this project, you can hit bugs in the JDK itself. The problem is that fixing such problems yourself and providing pull-requests or patches is not easily doable from an outside perspective of a Java developer. Even worse is that the core Java technologies are not truly following open-source principles. You can not comment issues, your issues might never reach the public and even if they do they might be neglegted for months or years or at all even though you really hit a wall that blocks your progress. The following are just the bugs we found that still have not been fixed until today while fortunately many others have been fixed already.
+
+* https://bugs.openjdk.java.net/browse/JDK-8173978[JDK-8173978] - Can not invoke default method (Lookup.in should allow teleporting from a lookup class in a named module without dropping all access) - see https://github.com/m-m-m/bean/issues/4[bean#4].
+* https://bugs.openjdk.java.net/browse/JDK-8248140[JDK-8248140] - Tooltip doesn't follow the Parent window on dragging - see https://github.com/m-m-m/ui-fx/issues/10[ui-fx#10]
+* https://github.com/m-m-m/util/issues/166[util#166] - Oracle/Eclipse compiler bug(s)
+* https://issues.apache.org/jira/browse/MJAVADOC-308[MJAVADOC-308] - OutOfMemoryError
+* http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812[4910812] - Enhance Hot Code Replacement
+* http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=1059797[1059797] - Duplicate Method in Class.getDeclaredMethods() if return type overridden
+
+== TeaVM
+
+* https://github.com/konsoletyper/teavm/issues/451[#451] - Support for java.time (see https://github.com/konsoletyper/teavm/pull/467[#467] and https://github.com/m-m-m/tvm/tree/master/time[mmm-tvm-time]).
+* https://github.com/konsoletyper/teavm/pull/555[#555] - add missing methods to java.util.Math (required by java.time) - see https://github.com/m-m-m/tvm/issues/2[tvm#2].
+
 == Maven and ecosystem
 
 * https://issues.apache.org/jira/browse/MNG-624[MNG-624] - automatic parent versioning
@@ -22,11 +38,6 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 == M2E
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=373023[373023] - Build path specifies execution environment JavaSE-1.x
 
-== Checkstyle
-* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1671882&group_id=29721[1671882] - Throwable occured (generic Exceptions)
-* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=2791544&group_id=29721[2791544] - Custom javadoc tags ...
-* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1155921&group_id=29721[29721] - RequireThis requires adding "this." to static members
-
 == Eclipse
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=338759[338759] -  The 'Suspend all validators' checkbox under Window > Preferences > Validation does not suspend validators
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=499267[499267] - Deprecation warnings even when @SupressWarnings("deprecation") is present
@@ -37,7 +48,15 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=499260[499260] - change code template defaults (non-Javadoc)
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=358114[358114] - Formatting XHTML file clears closing brace of Expression Language
 
+== Checkstyle
+* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1671882&group_id=29721[1671882] - Throwable occured (generic Exceptions)
+* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=2791544&group_id=29721[2791544] - Custom javadoc tags ...
+* http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1155921&group_id=29721[29721] - RequireThis requires adding "this." to static members
+
 == GWT
+
+Just for the record, we moved away from GWT to TeaVM since years...
+
 * http://code.google.com/p/google-web-toolkit/issues/detail?id=1054[1054] - Serialize final fields in GWT-RPC
 * http://code.google.com/p/google-web-toolkit/issues/detail?id=7224[7224] - Upgrade Jetty dependency
 * http://code.google.com/p/google-web-toolkit/issues/detail?id=5068[5068] - Please add support for Object#clone()
@@ -54,12 +73,6 @@ Here is a list of external bugs we struggle with or are begged in any way. You m
 
 == Hibernate
 * https://hibernate.atlassian.net/browse/HHH-8958[HHH-8958] - Support generic domain models
-
-== Java
-* https://github.com/m-m-m/util/issues/166[mmm-util-166] - Oracle compiler bug(s)
-* https://issues.apache.org/jira/browse/MJAVADOC-308[MJAVADOC-308] - OutOfMemoryError
-* http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4910812[4910812] - Enhance Hot Code Replacement
-* http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=1059797[1059797] - Duplicate Method in Class.getDeclaredMethods() if return type overridden
 
 == Validation
 * https://hibernate.atlassian.net/browse/BVAL-252[BVAL-252] - Improve support for the creation of constraint libraries
