@@ -1,8 +1,8 @@
 == Use
 * link:Home[]
+* link:FAQ[]s
 * link:Download[]
 * link:License[]
-* https://m-m-m.github.io/docs/api/[JavaDoc]
 * https://github.com/m-m-m/mmm#mmm[Modules]
 * link:Credits[]
 
