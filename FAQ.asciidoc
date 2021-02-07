@@ -1,0 +1,32 @@
+= FAQ
+:toc: macro
+
+These are the frequently asked questions (FAQs) about this project.
+
+toc::[]
+
+== Where is mmm?
+
+Currently the mmm is still work in progress.
+However, you can already download early releases from https://repo.maven.apache.org/maven2/io/github/m-m-m/[mmm@maven-central].
+Please get involved to speed up the progress and make the vision come true.
+
+== What is mmm?
+
+The mmm project provides various JPMS modules as a framework to build apps with Java with lightning speed and fun.
+See https://m-m-m.github.io[] to get started.
+
+== Is it mmm, m-m-m or what?
+
+The project name is Marvelous-Micro-Modules.
+The shortcut is officially mmm.
+However that name was already occupied (both initially on sourceforge and also later on github).
+So the technical shortcut id is m-m-m.
+Since m-m-m can not be used in some technical situations (e.g. Java package names), it is only used for where officially required.
+Therefore the java package namespace is `io.github.mmm` while the maven `groupId` is `io.github.m-m-m`.
+
+== What is net.sf.m-m-m?
+
+This project has a long history and started on sourceforge with maven `groupId` of `net.sf.m-m-m`.
+After continous evolutions, refactorings and improvements that took place on https://github.com[] we created a new namespace with `io.github.m-m-m` as `groupId`.
+All the new modules require at least Java11 and come as modules for JPMS.
