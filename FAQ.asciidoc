@@ -13,7 +13,7 @@ Please get involved to speed up the progress and make the vision come true.
 
 == What is mmm?
 
-The mmm project provides various JPMS modules as a framework to build apps with Java with lightning speed and fun.
+The mmm project provides various JPMS modules as a framework to build apps using Java with lightning speed and fun.
 See https://m-m-m.github.io[] to get started.
 
 == Aren't you reinventing the wheel?
