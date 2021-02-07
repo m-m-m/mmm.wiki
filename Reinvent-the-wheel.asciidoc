@@ -14,6 +14,12 @@ Furhter, all these grown frameworks rely on deep reflection at runtime what resu
 However, trends like cloud-native with https://www.graalvm.org/[GraalVM], etc. bring the death to deep-reflection at runtime.
 Besides reactive programming also brings a huge shift into programming (see https://r2dbc.io/[R2DBC] or https://www.jooq.org/[JOOQ]).
 So if the frameworks, standards and libraries we have been used to are in question and start to fall into pieces it may actually be a good point in time for something new and innovative...
+Further, we are the first framework that brings back the original promise of Java back to reality:
+[quote, Sun Microsystems, https://en.wikipedia.org/wiki/Write_once,_run_anywhere]
+____
+Write once, run anywhere
+____
+Our code is designed to run on any JVM, as cloud-native binary with https://www.graalvm.org/[GraalVM] *and* compiled to JavaScript or WebAssembly using http://teavm.org/[TeaVM].
 Read the following chapters (maybe skipping the next one) if you want to try understanding our point of view.
 
 === Vision
@@ -93,6 +99,7 @@ We designed validation from scratch with minimalistic but powerful ideas and als
 
 === UI
 
-The user-interface (UI) part is a really big story of its own.
-Please read https://github.com/m-m-m/ui-api/wiki[this article] to understand what we have done and why.
-
+Are you implementing clients (desktop, web and mobile) with Java?
+Most probably not.
+However, this will bring boilerplate coding and waste to its extreme.
+As the user-interface (UI) part is a really big story of its own, please read https://github.com/m-m-m/ui-api/wiki[this article] to understand what we have done and why.
