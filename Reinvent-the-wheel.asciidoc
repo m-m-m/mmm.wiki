@@ -20,7 +20,7 @@ Further, we are the first framework that brings back the original promise of Jav
 ____
 Write once, run anywhere
 ____
-Our code is designed to run on any JVM, as cloud-native binary with https://www.graalvm.org/[GraalVM] *and* compiled to JavaScript or WebAssembly using http://teavm.org/[TeaVM].
+Our code is designed to run on any JVM, as cloud-native binary with https://www.graalvm.org/[GraalVM] *and* compiled to JavaScript or WebAssembly using http://teavm.org/[TeaVM]. The approach is a little similar to https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor[Blazor] for `.NET` and `C#` but more sophisticated.
 Read the following chapters (maybe skipping the next one) if you want to try understanding our point of view.
 
 === Vision
