@@ -14,6 +14,7 @@ Furhter, all these grown frameworks rely on deep reflection at runtime what resu
 However, trends like cloud-native with https://www.graalvm.org/[GraalVM], etc. bring the death to deep-reflection at runtime.
 Besides reactive programming also brings a huge shift into programming (see https://r2dbc.io/[R2DBC] or https://www.jooq.org/[JOOQ]).
 So if the frameworks, standards and libraries we have been used to are in question and start to fall into pieces it may actually be a good point in time for something new and innovative...
+
 Further, we are the first framework that brings back the original promise of Java back to reality:
 [quote, Sun Microsystems, https://en.wikipedia.org/wiki/Write_once,_run_anywhere]
 ____
@@ -35,7 +36,7 @@ We are more than open and happy to donate our code, to refactor it, to re-integr
 However, if we would have tried to do all the things within OpenJDK, JavaFx, Jakarta EE, etc. our vision would have been dead before it was born!
 Innovation can not happen if you are fenced and framed by huge walls.
 If we could re-integrate our advanced features back into JavaFx properties and make them become a Java standard that exists completely decoupled from `JavaFx` we are more than happy to drop our own properties and move to that.
-If experts from `JavaFx`, and maybe all the other UI framework would join in and improve, redesign, optimize, and polish our https://github.com/m-m-m/ui-api[ui-api] to make it a real `Jakarata EE` standard and maybe `OpenJFX` would become a native implementation of that standard our dreams would have been surpassed.
+If experts from `JavaFx`, and maybe all the other UI frameworks would join in and improve, redesign, optimize, and polish our https://github.com/m-m-m/ui-api[ui-api] to make it a real `Jakarata EE` standard and maybe `OpenJFX` would become a native implementation of that standard our dreams would have been surpassed.
 If people show up that want to integrate Bean validation back into this framework we are also open for discussion.
 
 === Boilerplate code
