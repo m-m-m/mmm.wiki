@@ -18,11 +18,9 @@ For version control we are using https://git-scm.com/[GIT]. Download and install
 If you are having trouble that your `gitconfig` gets lost and git thinks your homedrive is on drive `Z:` then go to windows environment variables and set `HOME` to `%USERPROFILE%`.
 On linux just install via package-manager.
 
-After installation check out (clone) the entire codebase with recursive option (`--recursive`) from 
-https://github.com/m-m-m/mmm.git
-
 == Eclipse
-The recommended IDE is http://www.eclipse.org[Eclipse]. Further we are using https://github.com/oasp/oasp4j-ide/wiki[OASP4J-IDE]. You will find the settings in https://github.com/m-m-m/settings[settings repository] that you have to clone into your main workspace.
+We are using https://github.com/devonfw/ide/#devonfw-ide[devonfw-ide].
+When asked for the settings URL after running `setup` please enter: https://github.com/m-m-m/settings.git
 
 === Codebase
 Go to the menu and choose `File > Import`. Then select `Maven > Existing Maven Projects` and click `Next`.
