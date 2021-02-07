@@ -16,7 +16,7 @@ Besides reactive programming also brings a huge shift into programming (see http
 So if the frameworks, standards and libraries we have been used to are in question and start to fall into pieces it may actually be a good point in time for something new and innovative...
 
 Further, we are the first framework that brings back the original promise of Java back to reality:
-[quote, Sun Microsystems, https://en.wikipedia.org/wiki/Write_once,_run_anywhere]
+[quote, Sun Microsystems, https://en.wikipedia.org/wiki/Write_once%2C_run_anywhere]
 ____
 Write once, run anywhere
 ____
