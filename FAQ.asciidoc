@@ -16,6 +16,10 @@ Please get involved to speed up the progress and make the vision come true.
 The mmm project provides various JPMS modules as a framework to build apps with Java with lightning speed and fun.
 See https://m-m-m.github.io[] to get started.
 
+== Aren't you reinventing the wheel?
+
+Yes, we do. See link:reinvent-the-wheel[] for a detailed explanation.
+
 == Is it mmm, m-m-m or what?
 
 The project name is Marvelous-Micro-Modules.
