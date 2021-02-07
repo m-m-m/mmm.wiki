@@ -4,8 +4,4 @@ Marvelous-Micro-Modules (mmm) provides Java modules for development of applicati
 
 This `mmm` repository is used for general and strategic aspects concerning the whole project. To find code or specific documentation, file issues, create pull-requests, etc. please go to the corresponding repositories as this place is only for meta aspects of the project.
 
-== Links
-
-* https://m-m-m.github.io/[Homepage]
-* https://m-m-m.github.io/docs/api/[JavaDoc]
-* link:Download[]
+To navigate use the links in the side-bar on the right.
