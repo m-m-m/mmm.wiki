@@ -35,7 +35,7 @@ This project has a long history and started on sourceforge with maven `groupId` 
 All the new modules require at least Java11 and come as modules for JPMS.
 With Java modules and split-packages we had been forced to do incompatible changes.
 We used this as a chance to clenaup the code-base and massively simplified things.
-After continous evolutions, refactorings and improvements that took place on https://github.com[] we created a new namespace with `io.github.m-m-m` as `groupId` and Java package/module namespace `io.github.mmm`.
+After continuous evolutions, refactorings and improvements that took place on https://github.com[] we created a new namespace with `io.github.m-m-m` as `groupId` and Java package/module namespace `io.github.mmm`.
 You hopefully like it and easily jump on it.
 However, if you are still on Java8 or started using things like `mmm-util` and do not want to migrate,
 all is still there and currently still supported. So for the groupId `net.sf.m-m-m` and package `net.sf.mmm` you can look here:
