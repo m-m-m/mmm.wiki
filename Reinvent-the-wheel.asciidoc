@@ -64,7 +64,7 @@ After 20 years of doing all this non-sense we have to deeply question the "given
 === Properties
 
 We really have started using JavaFx properties (see https://github.com/m-m-m/property/commit/7934575222f2ad09c57eb1fbc5339db5291a7024[old traces]).
-There are many things in JavaFx properties that are really well.
+Most things of JavaFx properties are designed really well.
 We have "copied" all the good things but we changed some small things we did not like and espcially we added lots of missing features.
 So here is a list of features we added:
 
