@@ -105,4 +105,4 @@ We designed validation from scratch with minimalistic but powerful ideas and als
 Are you implementing clients (desktop, web and mobile) with Java?
 Most probably not.
 However, this will bring boilerplate coding and waste to its extreme.
-As the user-interface (UI) part is a really big story of its own, please read https://github.com/m-m-m/ui-api/wiki[this article] to understand what we have done and why.
+As the https://github.com/m-m-m/ui-api/[user-interface] (UI) part is a really big story of its own, please read https://github.com/m-m-m/ui-api/blob/master/doc/motivation.adoc[this article] to understand what we have done and why.
