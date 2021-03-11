@@ -75,7 +75,7 @@ So here is a list of features we added:
 * Generic and extendable metadata support.
 * Build in criteria support (see https://github.com/m-m-m/entity/blob/master/bean/src/test/java/io/github/mmm/entity/bean/sql/select/SelectTest.java[SelectTest] to get the entire idea).
 * Build in validation support designed in a holistic and consistent way (Do you know the `@Valid` hell with BV?).
-* Build in marhsalling support to (de)serialize to JSON, XML, etc.
+* Build in marshalling support to (de)serialize to JSON, XML, etc.
 
 And here is a list of things we changed (API incompatibilities):
 
