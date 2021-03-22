@@ -23,6 +23,8 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 
 == Maven and ecosystem
 
+* https://issues.apache.org/jira/browse/MNG-7125[MNG-7125] - Incorrect classpath due to JPMS magic
+* https://issues.apache.org/jira/browse/MRESOLVER-90[MRESOLVER-90] - HTML content in POM: Maven should validate content before storing in local repo
 * https://issues.apache.org/jira/browse/MNG-624[MNG-624] - automatic parent versioning
 * https://issues.apache.org/jira/browse/MNG-4161[MNG-4161] - possibility to omit version in dependency of same project
 * https://issues.apache.org/jira/browse/MNG-5181[MNG-5181] - New resolution from local repository is very confusing
