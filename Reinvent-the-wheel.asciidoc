@@ -74,7 +74,7 @@ So here is a list of features we added:
 * `getValueClass()` and `getValueType()` gives generic access to determine the type of the value contained in the property even if the value is `null`. This is a very important feature required for dynamic binding of beans to UI, etc.
 * Build in `copy` and `getReadOnly()` support.
 * Generic and extendable metadata support.
-* Build in criteria support (see https://github.com/m-m-m/entity/blob/master/bean/src/test/java/io/github/mmm/entity/bean/sql/select/SelectTest.java[SelectTest] to get the entire idea).
+* Build in criteria support (see https://github.com/m-m-m/orm/blob/master/core/src/test/java/io/github/mmm/orm/statement/select/SelectTest.java[SelectTest] to get the entire idea).
 * Build in validation support designed in a holistic and consistent way (Do you know the `@Valid` hell with BV?).
 * Build in marshalling support to (de)serialize to JSON, XML, etc.
 
