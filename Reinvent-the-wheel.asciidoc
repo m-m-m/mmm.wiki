@@ -13,6 +13,7 @@ Java Beans also known as POJOs suck heavily and the entire Java ecosystem (JEE, 
 Furhter, all these grown frameworks rely on deep reflection at runtime what results in bad performance and memory utilization.
 However, trends like cloud-native with https://www.graalvm.org/[GraalVM], etc. bring the death to deep-reflection at runtime.
 Besides reactive programming also brings a huge shift into programming (see https://r2dbc.io/[R2DBC] or https://www.jooq.org/[JOOQ]).
+As an alternative https://blogs.oracle.com/javamagazine/post/going-inside-javas-project-loom-and-virtual-threads[project Loom] brings virtual threads to Java so the days of limited thread-pools are over. However, this also means that `ThreadLocal` is dead and has to be replaced by https://medium.com/@oskarv/java-20-doubling-down-on-the-loom-project-3cf0d17763d5[ScopedValue].
 So if the frameworks, standards and libraries we have been used to are in question and start to fall into pieces it may actually be a good point in time for something new and innovative...
 
 Further, we are the first framework that brings back the original promise of Java back to reality:
