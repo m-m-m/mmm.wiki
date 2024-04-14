@@ -1,6 +1,6 @@
 = License
 
-We are are truly open-source community-based project. There is no company driving the project that is dictating the roadmap or trying to make money out of the code. The license will never change and the code and documentation is guaranteed to be free and open.
+We are a truly open-source community-based project. There is no company driving the project that is dictating the roadmap or trying to make money out of the code. The license will never change and the code and documentation is guaranteed to be free and open.
 
 == Code
 
