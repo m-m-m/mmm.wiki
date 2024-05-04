@@ -41,6 +41,8 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=373023[373023] - Build path specifies execution environment JavaSE-1.x
 
 == Eclipse
+* https://github.com/eclipse-jdt/eclipse.jdt.ui/issues/372[372] - JUnit failure trace view: Stracktrace garbled
+* https://github.com/eclipse-jdt/eclipse.jdt.core/issues/1465[1465] - Support additional module-info.java for tests
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=338759[338759] -  The 'Suspend all validators' checkbox under Window > Preferences > Validation does not suspend validators
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=499267[499267] - Deprecation warnings even when @SupressWarnings("deprecation") is present
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=499263[499263] - The method contains is not applicable for the arguments (assertj regression)
