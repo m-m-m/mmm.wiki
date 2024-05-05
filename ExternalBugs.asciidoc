@@ -30,6 +30,9 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://github.com/konsoletyper/teavm/pull/482[#482] - added support for String.isBlank() (fixed)
 * https://github.com/konsoletyper/teavm/pull/481[#481] - added support for java.lang.reflect.Type (fixed)
 * https://github.com/konsoletyper/teavm/pull/480[#480] - added Element.id property (fixed)
+* https://github.com/konsoletyper/teavm/issues/457[#457] - Consider supporting setCustomValidity (fixed)
+* https://github.com/konsoletyper/teavm/pull/459[#459] - added placeholder property (fixed)
+* https://github.com/konsoletyper/teavm/issues/455[#455] - Consider supporting Node.textContent property (fixed)
 
 == Maven and ecosystem
 
@@ -66,7 +69,7 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 
 == AssertJ
 * https://github.com/assertj/assertj/issues/3457[3457] - support for isImmutable()
-* https://github.com/assertj/assertj/issues/3230[3230] - Better error message instead of "actual is not empty while group of values to look for is"
+* https://github.com/assertj/assertj/issues/3230[3230] - Better error message instead of "actual is not empty while group of values to look for is" (fixed)
 
 == Checkstyle
 * http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1671882&group_id=29721[1671882] - Throwable occured (generic Exceptions)
@@ -89,6 +92,7 @@ Just for the record, we moved away from GWT to TeaVM since years...
 * https://code.google.com/p/google-web-toolkit/issues/detail?id=5252[5252] - java.lang.IncompatibleClassChangeError Found interface com.google.gwt.user.client.Element, but class was expected
 
 == Spring
+* https://github.com/spring-projects/spring-boot/issues/40191[#40191] - Ability to bind property as prefix to Java class with @ConfigurationProperties and as value to property (wontfix)
 * https://jira.springsource.org/browse/SPR-1358[SPR-1358] - ${...} placeholders support for import only works on system properties
 
 == Hibernate
