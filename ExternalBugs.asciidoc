@@ -24,6 +24,7 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://github.com/konsoletyper/teavm/pull/555[#555] - add missing methods to java.util.Math (fixed with https://github.com/konsoletyper/teavm/pull/859[#859]) - see https://github.com/m-m-m/tvm/issues/2[tvm#2].
 * https://github.com/konsoletyper/teavm/issues/778[#778] - Gradle migration broke JPMS support (fixed) 
 * https://github.com/konsoletyper/teavm/issues/573[#573] - unable to build / ResourceBundle.containsKey (fixed)
+* https://github.com/konsoletyper/teavm/pull/502[#502] - add int constructor for Java9+ compatibility (fixed)
 
 == Maven and ecosystem
 
