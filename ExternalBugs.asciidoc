@@ -53,6 +53,10 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=499260[499260] - change code template defaults (non-Javadoc)
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=358114[358114] - Formatting XHTML file clears closing brace of Expression Language
 
+== AssertJ
+* https://github.com/assertj/assertj/issues/3457[3457] - support for isImmutable()
+* https://github.com/assertj/assertj/issues/3230[3230] - Better error message instead of "actual is not empty while group of values to look for is"
+
 == Checkstyle
 * http://sourceforge.net/tracker/?func=detail&atid=397078&aid=1671882&group_id=29721[1671882] - Throwable occured (generic Exceptions)
 * http://sourceforge.net/tracker/?func=detail&atid=397078&aid=2791544&group_id=29721[2791544] - Custom javadoc tags ...
