@@ -3,7 +3,8 @@ toc::[]
 
 = External Bugs
 
-Here is a list of external bugs we struggle with or are begged in any way. You might want to support in any way (voting, commenting, fixing, etc.).
+Here is a list of external bugs or feature-requests we have been struggling with we created as feedback for improvement.
+You might want to support in any way (voting, commenting, fixing, etc.).
 
 == Java
 
