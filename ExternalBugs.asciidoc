@@ -37,10 +37,10 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://issues.apache.org/jira/browse/MRESOLVER-90[MRESOLVER-90] - HTML content in POM: Maven should validate content before storing in local repo (fixed)
 * https://issues.apache.org/jira/browse/MNG-624[MNG-624] - automatic parent versioning (fixed)
 * https://issues.apache.org/jira/browse/MNG-4161[MNG-4161] - possibility to omit version in dependency of same project
-* https://issues.apache.org/jira/browse/MNG-5181[MNG-5181] - New resolution from local repository is very confusing
+* https://issues.apache.org/jira/browse/MNG-5181[MNG-5181] - New resolution from local repository is very confusing (fixed)
 * https://issues.apache.org/jira/browse/MNG-2971[MNG-2971] - Variables are not replaced into installed pom file
-* https://issues.apache.org/jira/browse/MNG-2496[MNG-2496] - dependencyManagement not used for dependencies in plugin section.
-* https://issues.apache.org/jira/browse/MNG-2172[MNG-2172] - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency
+* https://issues.apache.org/jira/browse/MNG-2496[MNG-2496] - dependencyManagement not used for dependencies in plugin section. (wontfix)
+* https://issues.apache.org/jira/browse/MNG-2172[MNG-2172] - dependencyManagement.dependency.version's are not used when evaluating plugin.dependencies.dependency (wontfix)
 * https://issues.apache.org/jira/browse/MNG-1683[MNG-1683] - type zip for packaging ?
 * https://issues.apache.org/jira/browse/SCM-585[SCM-585] - "repository cannot be null" on ScmManager.makeProviderScmRepository(String, File)
 * https://issues.apache.org/jira/browse/SUREFIRE-478[SUREFIRE-478] - Specifying aggregate plus an outputDirectory results in an empty surefire-report.html file 
