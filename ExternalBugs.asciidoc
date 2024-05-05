@@ -25,6 +25,11 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://github.com/konsoletyper/teavm/issues/778[#778] - Gradle migration broke JPMS support (fixed) 
 * https://github.com/konsoletyper/teavm/issues/573[#573] - unable to build / ResourceBundle.containsKey (fixed)
 * https://github.com/konsoletyper/teavm/pull/502[#502] - add int constructor for Java9+ compatibility (fixed)
+* https://github.com/konsoletyper/teavm/pull/486[#486] - added Flow API for reactive programming (fixed)
+* https://github.com/konsoletyper/teavm/pull/483[#483] - support for Thread.UncaughtExceptionHandler (fixed)
+* https://github.com/konsoletyper/teavm/pull/482[#482] - added support for String.isBlank() (fixed)
+* https://github.com/konsoletyper/teavm/pull/481[#481] - added support for java.lang.reflect.Type (fixed)
+* https://github.com/konsoletyper/teavm/pull/480[#480] - added Element.id property (fixed)
 
 == Maven and ecosystem
 
