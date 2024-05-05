@@ -42,6 +42,7 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=373023[373023] - Build path specifies execution environment JavaSE-1.x
 
 == Eclipse
+* https://github.com/eclipse-jdt/eclipse.jdt.core/issues/2413[2413] - EJC fails: Problem detected during type inference: Unknown error at invocation of getReadOnly(P)
 * https://github.com/eclipse-jdt/eclipse.jdt.ui/issues/372[372] - JUnit failure trace view: Stracktrace garbled
 * https://github.com/eclipse-jdt/eclipse.jdt.core/issues/1465[1465] - Support additional module-info.java for tests
 * https://github.com/eclipse-jdt/eclipse.jdt.core/issues/1589[1589] - organize imports adding pointless imports
