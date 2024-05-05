@@ -20,7 +20,7 @@ Most regular Java developers never hit bugs in JDK. However, when working on ble
 == TeaVM
 
 * https://github.com/konsoletyper/teavm/issues/918[#918] - Support for SLF4J 2.x
-* https://github.com/konsoletyper/teavm/issues/451[#451] - Support for java.time (see https://github.com/konsoletyper/teavm/pull/467[#467] and https://github.com/m-m-m/tvm/tree/master/time[mmm-tvm-time]).
+* https://github.com/konsoletyper/teavm/issues/451[#451] - Support for java.time (fixed).
 * https://github.com/konsoletyper/teavm/pull/555[#555] - add missing methods to java.util.Math (required by java.time) - see https://github.com/m-m-m/tvm/issues/2[tvm#2].
 
 == Maven and ecosystem
