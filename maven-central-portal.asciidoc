@@ -45,7 +45,7 @@ The two repository and sync services differ significantly:
 .. Ideally use https://maven.apache.org/guides/mini/guide-encryption.html[password encryption] what is perfectly simplified with https://github.com/devonfw/IDEasy/[IDEasy].
 . Modify and test your project locally
 .. Find your https://central.sonatype.org/publish/publish-maven/#distribution-management-and-authentication[nexus-staging-maven-plugin] and remove it or move it to a profile that is not active by default anymore.
-.. Add https://central.sonatype.org/publish/publish-portal-maven/[central-publishing-maven-plugin] to be active by default (if you want to switch easily back to legacy the also use a profile).
+.. Add https://central.sonatype.org/publish/publish-portal-maven/[central-publishing-maven-plugin] to be active by default (if you want to switch easily back to legacy then also use a profile).
 .. Test your changes by running a deployment. Since your namespace is not yet migrated, this will fail but you should easily see if there are syntax errors in your `pom.xml` or the new plugin is not triggered or credentials are not found.
 .. If you have a complex or critical project, I would recommend to create a new test namespace and locally test (SNAPSHOT) deployments via that namespace to ensure all credentials and configs are working well. Also this helps to test your workflows and setup. Simply change the groupId in your `pom.xml` locally and temporary to the test namespace for your experiments.
 . Finally do the migration when you think you are ready
