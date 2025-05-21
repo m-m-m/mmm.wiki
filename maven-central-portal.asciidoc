@@ -58,7 +58,7 @@ The two repository and sync services differ significantly:
 == Conclusion
 
 This migration is not easy and free of risks.
-I ran into many pitfalls and blocked my project entirely from any further progress for a significant time what is quite a pain.
+I ran into many pitfalls and blocked my project entirely from any further progress for a significant time what is quite a pain (see issue https://github.com/m-m-m/mmm/issues/2[mmm#2]).
 Therefore, be wise and learn from my mistakes!
 I hope you find my guide helpful - since I was quite lost with the official documentation I wanted to share this with others so they can avoid similar pain.
 
