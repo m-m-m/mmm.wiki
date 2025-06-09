@@ -14,7 +14,7 @@ So before starting such migration carefully read and understand the entire conte
 
 The two repository and sync services differ significantly:
 
-* Both services use different URLs to login: https://central.sonatype.com/publishing/namespaces[central.sonatype.com] vs. https://s01.oss.sonatype.org/[] (or even without `s01` for more legacy).
+* Both services use different URLs to login: [central.sonatype.com] vs. https://s01.oss.sonatype.org/[] (or even without `s01` for more legacy).
 * Both services use different incompatible access token systems.
 * Therefore you need to go to https://central.sonatype.com/account[] and click on `Generate User Token`.
 ** ATTENTION: The new mechanism is far from intuitive.
@@ -23,6 +23,8 @@ The two repository and sync services differ significantly:
 * You need to use different maven plugins for deployment: https://central.sonatype.org/publish/publish-portal-maven/[central-publishing-maven-plugin] vs. https://central.sonatype.org/publish/publish-maven/#distribution-management-and-authentication[nexus-staging-maven-plugin]
 * For Gradle it seems there is no real solution available yet so if you are using Gradle better do not hurry to progress with the migration.
 * The new plugin automatically derives repository URLs and is not using `<distributionManagement>`.
+However, for SNAPSHOT deployments this seems not to be the case.
+Therefore you need to remove `<distributionManagement>` from your `pom.xml`.
 * The https://central.sonatype.org/publish/publish-portal-maven/#credentials[documentation only states implicitly] that the `<id>` for the `<server>` credentials is hardwired to `central` now. As I missed this, I had to learn it from stacktraces with `mvn -X`.
 * In case you are deploying `SNAPSHOT` releases and maybe even consuming them as artifacts downloaded by maven in modularized builds, there are big changes ahead. For documentation see https://central.sonatype.org/publish/publish-portal-snapshots/[publishing SNAPSHOTs]. So first you need to enable `SNAPSHOT` deployment for your namespace as described in the documentation.
 * However, I am still unable to deploy SNAPSHOTs and always get 403.
@@ -46,6 +48,8 @@ The two repository and sync services differ significantly:
 . Modify and test your project locally
 .. Find your https://central.sonatype.org/publish/publish-maven/#distribution-management-and-authentication[nexus-staging-maven-plugin] and remove it or move it to a profile that is not active by default anymore.
 .. Add https://central.sonatype.org/publish/publish-portal-maven/[central-publishing-maven-plugin] to be active by default (if you want to switch easily back to legacy then also use a profile).
+.. Remove  `<distributionManagement>` from your `pom.xml`.
+.. If you have a `<repository>` section for SNAPSHOT versions in your `pom.xml` with `<url>` pointing to https://s01.oss.sonatype.org/[] or https://oss.sonatype.org/[] you need to change the URL to https://central.sonatype.com/repository/maven-snapshots[].
 .. Test your changes by running a deployment. Since your namespace is not yet migrated, this will fail but you should easily see if there are syntax errors in your `pom.xml` or the new plugin is not triggered or credentials are not found.
 .. If you have a complex or critical project, I would recommend to create a new test namespace and locally test (SNAPSHOT) deployments via that namespace to ensure all credentials and configs are working well. Also this helps to test your workflows and setup. Simply change the groupId in your `pom.xml` locally and temporary to the test namespace for your experiments.
 . Finally do the migration when you think you are ready
