@@ -14,7 +14,7 @@ So before starting such migration carefully read and understand the entire conte
 
 The two repository and sync services differ significantly:
 
-* Both services use different URLs to login: [central.sonatype.com] vs. https://s01.oss.sonatype.org/[] (or even without `s01` for more legacy).
+* Both services use different URLs to login: `central.sonatype.com` vs. https://s01.oss.sonatype.org/[] (or even without `s01` for more legacy).
 * Both services use different incompatible access token systems.
 * Therefore you need to go to https://central.sonatype.com/account[] and click on `Generate User Token`.
 ** ATTENTION: The new mechanism is far from intuitive.
