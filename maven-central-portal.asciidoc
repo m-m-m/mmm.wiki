@@ -65,11 +65,11 @@ I ran into many pitfalls and blocked my project entirely from any further progre
 Therefore, be wise and learn from my mistakes!
 I hope you find my guide helpful - since I was quite lost with the official documentation I wanted to share this with others so they can avoid similar pain.
 
-My problems are not yet resolved and I have not yet received any feedback from central-support@sonatype.com but I will update this page,
-whenever I make progress or get new insights.
+My problems are meanwhile resolved. I also received some feedback from central-support@sonatype.com.
+I updated this page with all my findings and experience I collected on my way.
 
 Finally, I want to outline that I am very thankful for the services Sonatype is providing for decades.
-The are actively supporting the Java and Maven community and operate a critical infrastructure with support for thousands of OSS projects for free.
+They are actively supporting the Java and Maven community and operate a critical infrastructure with support for thousands of OSS projects for free.
 Already the resources to provide these Maven terra-bytes of downloads are massive and the service is excellent and available 7x24!
 Therefore, this is absolutely not an accusation or rant about the migration.
 I just want to help with the problems I was running into.
