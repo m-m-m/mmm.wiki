@@ -27,6 +27,14 @@ However, for SNAPSHOT deployments this seems not to be the case.
 Therefore you need to remove `<distributionManagement>` from your `pom.xml`.
 * The https://central.sonatype.org/publish/publish-portal-maven/#credentials[documentation only states implicitly] that the `<id>` for the `<server>` credentials is hardwired to `central` now. As I missed this, I had to learn it from stacktraces with `mvn -X`.
 * In case you are deploying `SNAPSHOT` releases and maybe even consuming them as artifacts downloaded by maven in modularized builds, there are big changes ahead. For documentation see https://central.sonatype.org/publish/publish-portal-snapshots/[publishing SNAPSHOTs]. So first you need to enable `SNAPSHOT` deployment for your namespace as described in the documentation.
+* For `SNAPSHOT` releases there is bigger impact. Not only the URL changes what may imply links in your documentation (or in my case even the code for automatic updating). Also the new SNAPSHOT repo is not browsable anymore. Even worse it shows the following message:
++
+> This maven2 hosted repository is not directly browseable at this URL.
+>
+> Please use the https://central.sonatype.com/#browse/browse:maven-snapshots[browse] or https://central.sonatype.com/service/rest/repository/browse/maven-snapshots/[HTML index] views to inspect the contents of this repository.
++
+The first link is only finding the SNAPSHOTs from legacy OSSRH and the second link is broken.
+I hope this is only temporary but it can cause a lot of confusion if you have a large user-base that may download SNAPSHOT releases.
 * However, I was still unable to deploy SNAPSHOTs and got 403 or 401. In such cases double check that your `<server>` credentials use `<id>central</id>` (in case of 401) and that `<distributionManagement>` is removed and your `<repository>` for SNAPSHOTs is pointing to https://central.sonatype.com/repository/maven-snapshots[] (in case of 403).
 
 == Step by Step instructions
