@@ -66,6 +66,40 @@ I hope this is only temporary but it can cause a lot of confusion if you have a 
 .. Go to github and edit your secrets for the deployment username and password from the new user token generated above.
 .. Run your regular process to deploy a new release and verify that all works fine. As always be patient since releases need so time from the deployment until they actually arrive on https://repo1.maven.org/maven2/[maven central].
 
+== Known issues
+
+If you have test-only modules, before you could simply do this in your `pom.xml`:
+```
+  <properties>
+    <maven.javadoc.skip>true</maven.javadoc.skip>
+    <maven.deploy.skip>true</maven.deploy.skip>
+  </properties>
+```
+
+This would skip the `maven-javadoc-plugin` (that otherwise fails if no class is present in `src/main/java`) and `maven-deploy-plugin` (to avoid the test module being deployed and ending up on maven central).
+
+However, https://central.sonatype.org/publish/publish-portal-maven/#automatic-publishing[central-publishing-maven-plugin] does not support this.
+You will end up with an error like this:
+```
+[INFO] Going to upload C:\Users\joerg\projects\mmm\workspaces\main\l10n\target\central-publishing\central-bundle.zip
+[INFO] Uploaded bundle successfully, deployment name: Deployment, deploymentId: 955bce61-5310-4b17-aebf-ae971f931cc3. Deployment will publish automatically
+[INFO] Waiting until Deployment 955bce61-5310-4b17-aebf-ae971f931cc3 is validated
+[ERROR]
+
+Deployment 955bce61-5310-4b17-aebf-ae971f931cc3 failed
+pkg:maven/io.github.m-m-m/mmm-rpc-server-java-test@0.9.12:
+ - Javadocs must be provided but not found in entries
+```
+
+First of all this error message is very confusing since the module referenced for the upload (here `l10n`) and the module referenced in the error message (here `mmm-rpc-server-java-test`) are not related and have no dependency.
+The problem is that `central-publishing-maven-plugin` gathers all modules and at the end releases everything together.
+As a result, your entire deployment is broken and nothing gets released.
+This might be better than releasing parts of your modules but it turns out as a blocker unless you rework your structures and use other hacks to avoid this problem.
+
+Why would I need a test-only module? Simply because with java-platform-module-system (JPMS) it is not possible to have a `module-info` for test that `requires` the main `module-info` (see also https://maven.apache.org/plugins/maven-compiler-plugin-4.x/modules.html[modules@maven-compiler-plugin].
+So in order to test behaviour when services are added via `module-info` or how optional modules are handled, the only possible way is to add an extra test-module.
+However, this should not force you to deploy such test-module to maven central.
+
 == Conclusion
 
 This migration is not easy and free of risks.
@@ -73,7 +107,7 @@ I ran into many pitfalls and blocked my project entirely from any further progre
 Therefore, be wise and learn from my mistakes!
 I hope you find my guide helpful - since I was quite lost with the official documentation I wanted to share this with others so they can avoid similar pain.
 
-My problems are meanwhile resolved. I also received some feedback from central-support@sonatype.com.
+My blocker problems are meanwhile resolved. I also received some feedback from central-support@sonatype.com.
 I updated this page with all my findings and experience I collected on my way.
 
 Finally, I want to outline that I am very thankful for the services Sonatype is providing for decades.
