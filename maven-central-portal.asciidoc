@@ -96,6 +96,8 @@ The problem is that `central-publishing-maven-plugin` gathers all modules and at
 As a result, your entire deployment is broken and nothing gets released.
 This might be better than releasing parts of your modules but it turns out as a blocker unless you rework your structures and use other hacks to avoid this problem.
 
+To fix this issue configure https://central.sonatype.org/publish/publish-portal-maven/#excludeartifacts[excludeArtifacts] property of the plugin to your `artifactId` in such test module. You could also list all such `artifactId` values in your parent pom, but this is less maintainable.
+
 Why would I need a test-only module? Simply because with java-platform-module-system (JPMS) it is not possible to have a `module-info` for test that `requires` the main `module-info` (see also https://maven.apache.org/plugins/maven-compiler-plugin-4.x/modules.html[modules@maven-compiler-plugin].
 So in order to test behaviour when services are added via `module-info` or how optional modules are handled, the only possible way is to add an extra test-module.
 However, this should not force you to deploy such test-module to maven central.
@@ -115,4 +117,4 @@ They are actively supporting the Java and Maven community and operate a critical
 Already the resources to provide these Maven terra-bytes of downloads are massive and the service is excellent and available 7x24!
 Therefore, this is absolutely not an accusation or rant about the migration.
 I just want to help with the problems I was running into.
-If this page helps to improve the official documentation, I am happy to delete it as soon as it is not needed anymore.
+If this page helps to improve the official documentation, I am happy to delete it as soon as it is not needed any more.
